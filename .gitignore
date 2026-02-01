@@ -1,0 +1,10 @@
+# ROS2 workspace
+build/
+install/
+log/
+
+# Editor / OS
+.vscode/
+*.swp
+*.tmp
+.DS_Store
